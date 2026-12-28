@@ -1,5 +1,8 @@
 # Zamân-ı Endülüs (zamani-endulus)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <p align="center">
   <img src="docs/images/zamani_endulus_banner.jpg" alt="Zamân-ı Endülüs Medeniyet Panoraması" width="100%" />
 </p>
